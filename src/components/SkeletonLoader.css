@@ -1,0 +1,76 @@
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+.skeleton-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 420px;
+  border-radius: var(--radius-lg);
+}
+
+.skeleton-image {
+  height: 200px;
+  width: 100%;
+}
+
+.skeleton-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.skeleton-badges {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.skeleton-badge {
+  height: 20px;
+  width: 60px;
+  border-radius: var(--radius-full);
+}
+
+.skeleton-title {
+  height: 24px;
+  width: 90%;
+  margin-bottom: 8px;
+  border-radius: var(--radius-sm);
+}
+
+.skeleton-title.short {
+  width: 50%;
+  margin-bottom: 16px;
+}
+
+.skeleton-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.skeleton-tag {
+  height: 18px;
+  width: 45px;
+  border-radius: var(--radius-sm);
+}
+
+.skeleton-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  gap: 12px;
+}
+
+.skeleton-btn {
+  height: 38px;
+  flex: 1;
+  border-radius: var(--radius-md);
+}
